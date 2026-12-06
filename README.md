@@ -10,7 +10,7 @@
 
 ## 프로젝트
 - **[스킬모아](https://www.skillmoa.com)** ([저장소](https://github.com/jhs3104/skillmoa))
-  한국어 AI 에이전트 스킬 디렉터리. GitHub의 SKILL.md를 3시간마다 수집해 한국어 요약과 설치 전 확인할 점을 정리합니다.
+  한국어 AI 에이전트 스킬 디렉터리. GitHub의 SKILL.md를 3시간마다 수집해 한국어 요약을 제공합니다.
   Python · Astro · Cloudflare Workers · Claude API
 - **[t-raider](https://github.com/jhs3104/t-raider)**
   역할을 나눈 AI 에이전트들이 뉴스·공시를 판정하고 서로 검토하는 개인 투자 앱. 판정은 실제 주가로 채점하고 매매는 차트 규칙이 정하며 모의 매매만 합니다.
